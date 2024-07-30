@@ -11,7 +11,7 @@ const app = express();
 app.use(
   cors({
     origin: [
-      "https://23-engineering-cal-web.dev.3si.vn/",
+      "https://23-engineering-cal-web.dev.3si.vn",
       "http://localhost:8848",
       "https://23-aus-ecl.stg.3si.vn",
     ],

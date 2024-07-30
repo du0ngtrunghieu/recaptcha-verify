@@ -6,6 +6,7 @@ const route = express.Router();
 route.post("/verify", async (req, res) => {
   try {
     const { captchaValue } = req.body;
+    console.log(captchaValue);
     const { data } = await axios.post(
       `https://www.google.com/recaptcha/api/siteverify?secret=${process.env.SITE_SECRET}&response=${captchaValue}`
     );
